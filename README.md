@@ -28,3 +28,5 @@ New digits test: 29 out of 30
 
 ## Five mistakes (CNN)
 ![Mistakes](mistakes.png)
+
+![New digits](new_digits.png)
